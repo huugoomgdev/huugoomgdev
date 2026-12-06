@@ -27,8 +27,8 @@ Fixed UI issues and improved search and filtering on the websites of several Gal
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=huugomgdev&bg_color=0d1117&color=8b949e&line=2f81f7&point=f0f6fc&area=true&area_color=2f81f7&title_color=f0f6fc&hide_border=true&radius=6&custom_title=Contribution%20activity%20(last%2031%20days)">
-  <img alt="Hugo's GitHub contribution activity over the last 31 days" src="https://github-readme-activity-graph.vercel.app/graph?username=huugomgdev&bg_color=ffffff&color=57606a&line=0969da&point=0969da&area=true&area_color=0969da&title_color=24292f&hide_border=true&radius=6&custom_title=Contribution%20activity%20(last%2031%20days)">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/huugomgdev/huugomgdev/main/profile-3d-contrib/profile-night-rainbow.svg">
+  <img alt="Hugo's GitHub contributions as a 3D calendar" src="https://raw.githubusercontent.com/huugomgdev/huugomgdev/main/profile-3d-contrib/profile-green-animate.svg">
 </picture>
 
 ## Get in touch
