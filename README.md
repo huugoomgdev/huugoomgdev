@@ -26,7 +26,7 @@ Fixed UI issues and improved search and filtering on the websites of several Gal
 
 ## Activity
 
-![Hugo's GitHub contributions as a 3D calendar](./profile-3d-contrib/profile-night-rainbow.svg)
+![Contributions per month over the last 12 months](./activity.svg)
 
 ## Get in touch
 
