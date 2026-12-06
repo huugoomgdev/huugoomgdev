@@ -26,10 +26,7 @@ Fixed UI issues and improved search and filtering on the websites of several Gal
 
 ## Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/huugomgdev/huugomgdev/main/profile-3d-contrib/profile-night-rainbow.svg">
-  <img alt="Hugo's GitHub contributions as a 3D calendar" src="https://raw.githubusercontent.com/huugomgdev/huugomgdev/main/profile-3d-contrib/profile-green-animate.svg">
-</picture>
+![Hugo's GitHub contributions as a 3D calendar](./profile-3d-contrib/profile-night-rainbow.svg)
 
 ## Get in touch
 
